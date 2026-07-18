@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ebube Asher, Cybersecurity Student and Web Developer</title>
+<meta name="description" content="Portfolio of Ebube Asher, a Cybersecurity student at Miva Open University combining front-end development with security fundamentals.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marck+Script&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a class="logo" href="#home">Ebube Asher</a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#planner">Planner</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#planner">Planner</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="pill"><span class="pill-dot" aria-hidden="true"></span>Open to internships and freelance work</p>
+        <p class="signature">Hi, I'm Ebube</p>
+        <h1>A cybersecurity student who builds thoughtful, secure interfaces.</h1>
+        <p class="hero-lead">
+          I'm a 100 level Cybersecurity student at Miva Open University. I pair front end
+          development with security fundamentals to design experiences that feel as good
+          as they hold up.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View my projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <img src="hero.jpeg" alt="Portrait of Ebube Asher">
+        </div>
+        <p class="photo-caption">Cybersecurity Student, Miva Open University</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-center reveal">About</p>
+      <h2 class="section-title center reveal">Where curiosity meets discipline</h2>
+
+      <div class="about-grid reveal">
+        <div class="about-photo">
+          <img src="about.jpeg" alt="Photo of Ebube Asher">
+        </div>
+
+        <div class="about-content">
+          <p class="about-text">
+            I'm a Cybersecurity student at Miva Open University, and I combine front end
+            development skills with a growing foundation in security principles. My goal
+            is to build digital experiences that are visually considered and genuinely
+            functional, while I progress in my field.
+          </p>
+
+          <dl class="fact-list">
+            <div class="fact-row"><dt>Experience</dt><dd>1 year</dd></div>
+            <div class="fact-row"><dt>Field of development</dt><dd>Cybersecurity, web development, Python</dd></div>
+            <div class="fact-row"><dt>Aspirations</dt><dd>Ethical hacker, programmer, web designer</dd></div>
+            <div class="fact-row"><dt>School</dt><dd>Miva Open University</dd></div>
+            <div class="fact-row"><dt>Goals</dt><dd>Specialize and grow skilled in every part of the field</dd></div>
+            <div class="fact-row"><dt>Email</dt><dd><a href="mailto:njoteaasher@gmail.com">njoteaasher@gmail.com</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-center reveal">Projects</p>
+      <h2 class="section-title center reveal">Selected projects</h2>
+      <p class="projects-lead center reveal">
+        Small builds from coursework and independent practice, each one pairing a bit of
+        design with a bit of security thinking.
+      </p>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.pexels.com/photos/11391947/pexels-photo-11391947.jpeg?auto=compress&amp;w=1260&amp;h=750&amp;dpr=1" alt="Smartphone wrapped in a chain with a padlock, symbolizing security">
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Security tool</span>
+            <h3>Password Strength Checker</h3>
+            <p>A small JavaScript tool that scores a password in real time and explains
+              what makes it weak, built to practice DOM work and basic security heuristics.</p>
+            <ul class="project-stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.pexels.com/photos/7054399/pexels-photo-7054399.jpeg?auto=compress&amp;w=1260&amp;h=750&amp;dpr=1" alt="Minimalist desk with a calculator, budget documents, and colorful pens">
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Personal finance</span>
+            <h3>Student Budget Tracker</h3>
+            <p>A lightweight tool for tracking monthly allowance and expenses by category,
+              with running totals that update as entries are added.</p>
+            <ul class="project-stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.pexels.com/photos/37831090/pexels-photo-37831090/free-photo-of-student-studying-with-laptop-in-sunny-classroom.jpeg?auto=compress&amp;w=1260&amp;h=750&amp;dpr=1" alt="Student studying with a laptop in a sunlit classroom">
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Awareness guide</span>
+            <h3>Phishing Awareness Guide</h3>
+            <p>A short educational microsite explaining common phishing tactics and how to
+              spot them, built for a campus digital safety talk.</p>
+            <ul class="project-stack">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="skills" id="skills">
+    <div class="wrap skills-grid">
+      <div class="skills-intro reveal">
+        <p class="eyebrow">Skills</p>
+        <h2 class="section-title">Coursework into code</h2>
+        <p>
+          As a 100 level student, I don't just learn theory, I build. I'm translating
+          coursework into working code, sharpening front end fundamentals while laying
+          groundwork for backend development and security practice.
+        </p>
+        <div class="stat">
+          <span class="stat-num">1</span>
+          <span class="stat-label">Year of<br>active practice</span>
+        </div>
+      </div>
+
+      <ul class="skill-bars reveal">
+        <li>
+          <div class="skill-label"><span>HTML</span><span>76%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="--pct: 76%"></div></div>
+        </li>
+        <li>
+          <div class="skill-label"><span>CSS</span><span>82%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="--pct: 82%"></div></div>
+        </li>
+        <li>
+          <div class="skill-label"><span>JavaScript</span><span>15%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="--pct: 15%"></div></div>
+        </li>
+        <li>
+          <div class="skill-label"><span>PHP</span><span>2%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="--pct: 2%"></div></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PLANNER ================= -->
+  <section class="planner" id="planner">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-center reveal">Planner</p>
+      <h2 class="section-title center reveal">Academic planner</h2>
+      <p class="planner-lead reveal">Track goals, assignments, and deadlines for the term.</p>
+
+      <div class="planner-card reveal">
+        <form class="planner-form" id="plannerForm">
+          <label class="sr-only" for="taskInput">Enter a task</label>
+          <input type="text" id="taskInput" placeholder="Enter your academic goal or task" autocomplete="off">
+          <button type="submit">Add task</button>
+        </form>
+
+        <div class="planner-stats" id="plannerStats">
+          <span><strong id="statTotal">0</strong> total</span>
+          <span><strong id="statDone">0</strong> completed</span>
+          <span><strong id="statPending">0</strong> pending</span>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+        <p class="task-empty" id="taskEmpty">No tasks yet. Add your first goal above.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-intro reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section-title">Let's build something</h2>
+        <p>
+          Have a project, a question about my coursework, or just want to say hello?
+          Send a message and I'll get back to you.
+        </p>
+        <a class="contact-email" href="mailto:njoteaasher@gmail.com">njoteaasher@gmail.com</a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-signature">Ebube Asher</span>
+    <span>Cybersecurity Student at Miva Open University</span>
+    <span>All rights reserved, 2026</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
